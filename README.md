@@ -27,96 +27,12 @@ Here are some ideas to get you started:
   <br>
     
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-18-blue?style=flat)
 
-**🐱 My GitHub Data** 
+```txt
+From: 18 December 2026 - To: 25 December 2026
 
-> 📦 1.6 MB Used in GitHub's Storage 
- > 
-> 🏆 311 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 68 Public Repositories 
- > 
-> 🔑 29 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                2208 commits        ██████████████████████░░░   88.85 % 
-🌆 Daytime                153 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
-🌃 Evening                120 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   356 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
-Tuesday                  341 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Wednesday                411 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-Thursday                 337 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
-Friday                   355 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Saturday                 347 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-Sunday                   338 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+Other   6 mins                █████████████████████████   100.00 %
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Shanghai
-
-💬 Programming Languages: 
-Other                    6 mins              █████████████████████████   100.00 % 
-
-🔥 Editors: 
-VS Code                  6 mins              █████████████████████████   100.00 % 
-
-🐱‍💻 Projects: 
-Unknown Project          6 mins              █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Windows                  6 mins              █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 6 mins (100.0%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.00 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 1 AI Prompts
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 41 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
-```
-
-**I Mostly Code in C++** 
-
-```text
-C++                      10 repos            ███████░░░░░░░░░░░░░░░░░░   28.57 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-Swift                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
-Batchfile                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/tao8687/tao8687/master/assets/bar_graph.png)
-
-
- Last Updated on 25/12/2026 05:46:45 UTC
 <!--END_SECTION:waka-->
 </details>
