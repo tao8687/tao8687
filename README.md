@@ -27,12 +27,86 @@ Here are some ideas to get you started:
   <br>
     
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C134%20hrs%2048%20mins-blue?style=flat)
 
-```txt
-From: 25 December 2026 - To: 01 January 2027
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-14%20hrs%2012%20mins-blue?style=flat)
 
-No activity tracked
+![Profile Views](http://img.shields.io/badge/Profile%20Views-47-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 1.6 MB Used in GitHub's Storage 
+ > 
+> 🏆 2 Contributions in the Year 2027
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 69 Public Repositories 
+ > 
+> 🔑 29 Private Repositories 
+ > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                2229 commits        ██████████████████████░░░   86.70 % 
+🌆 Daytime                185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
+🌃 Evening                153 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+🌙 Night                  4 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Tuesday                  357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Wednesday                436 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Thursday                 357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Friday                   368 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Saturday                 357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Sunday                   339 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
 ```
 
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+
+🐱‍💻 Projects: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in C++** 
+
+```text
+C++                      10 repos            ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Swift                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+Batchfile                1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/tao8687/tao8687/master/assets/bar_graph.png)
+
+
+ Last Updated on 02/01/2027 05:32:21 UTC
 <!--END_SECTION:waka-->
 </details>
